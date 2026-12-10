@@ -1,5 +1,5 @@
 ARG VER="1.2.0"
-ARG GO="1.26"
+ARG GO="1.27"
 ARG ARCH="amd64"
 ARG OS="linux"
 
